@@ -11,12 +11,13 @@
  
  
 ## Artikel
-Grün umrandete Box um informationene hervorzuheben.
+Grün umrandete Box um Informationen hervorzuheben.
 
 `.artikel` Hauptklasse  
 `.artikel-schatten` Fügt Schatten hinzu  
 `.artikel-titel` Titel für Artikel  
-`.artikel-bild` Bild für Artikel (wird)
+`.artikel-bild` Bild für Artikel  
+(wird bei kleiner Bildschirmgröße nicht Angezeigt)
 
 ##### Beispiel
 ```
