@@ -1,4 +1,4 @@
-Inhalt
+### Inhalt
  * Artikel
  * Infobox
  * Überschriften
