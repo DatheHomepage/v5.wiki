@@ -3,4 +3,5 @@
 ### Inhalt
 1. CSS Klassen und Anwendung
 2. Bildschirmgrößen
-3. 
+3. Struktur der Seite
+4. ...
