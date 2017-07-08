@@ -43,3 +43,22 @@ Box für Seitenleisten
     Straße 123
 </div>
 ```
+
+
+## Bilder
+Bilder formatieren
+
+`.bild-s` Bild klein  
+`.bild-m` Bild mittelgroß  
+`.bild-l` Bild groß  
+`.bild-xl` Bild extra-groß
+
+`.bild-links` Bild links neben Text anordnen  
+`.bild-rechts` Bild rechts neben Text anordnen
+
+`.bild-mittig` Bild mittig anordnen
+
+##### Beispiel
+```
+TODO
+```
