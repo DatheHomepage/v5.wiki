@@ -43,6 +43,17 @@ Box für Seitenleisten
 </div>
 ```
 
+## Überschriften
+Überschriften 
+
+`.titel` Hauptüberschrift für eine Seite  
+`.subtitel` Klein Überschrift für Abschnitte 
+
+##### Beispiel
+```
+<div class="titel">Dathe-Gymnasium</div>
+<div class="subtitel">Aktuelles</div>
+```
 
 ## Bilder
 Größe und Position setzen
