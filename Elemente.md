@@ -60,3 +60,24 @@ Größe und Position setzen
 ```
 TODO
 ```
+
+## Tabellen
+Tabellen TODO: Responsive
+
+`.table` Hauptklasse  
+Kopfzeile wird grün gefärbt und doppelte Ränder zusammengefügt  
+`.noborder` Keine Umrandung
+
+##### Beispiel
+```
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Alter</th>
+    </tr>
+    <tr>
+        <td>Bob</td>
+        <td>10</td>
+    <tr>
+</table>
+```
