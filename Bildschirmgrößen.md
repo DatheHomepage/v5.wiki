@@ -1,5 +1,4 @@
-# Bildschirmgrößen
-
+Die Webseite passt sich an die Breite des Bildschirms an.
 
 |        | Größe       | Menüleiste|Infoleiste|Weiteres                 |
 | -------|-------------| ----------|----------|-------------------------|
