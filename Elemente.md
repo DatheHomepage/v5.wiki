@@ -1,5 +1,3 @@
-# Elemente.css
-
 Inhalt
  * Artikel
  * Infobox
