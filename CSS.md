@@ -1,5 +1,3 @@
-# CSS
-
 Das CSS ist auf mehrere Dateien aufgeteilt um das Arbeiten zu vereinfachen.
 
 
