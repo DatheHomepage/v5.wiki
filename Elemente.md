@@ -46,7 +46,7 @@ Box für Seitenleisten
 
 
 ## Bilder
-Bilder formatieren
+Größe und Position setzen
 
 `.bild-s` Bild klein  
 `.bild-m` Bild mittelgroß  
